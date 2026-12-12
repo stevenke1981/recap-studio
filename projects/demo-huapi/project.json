@@ -1,0 +1,15 @@
+{
+  "slug": "demo-huapi",
+  "title": "畫皮：披著美人皮的，究竟是誰？｜聊齋志異・一口氣看完",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "voice": "zh-TW-YunJheNeural",
+  "tts_rate": "-5%",
+  "target_minutes": 5.5,
+  "bgm": "04_assets/bgm/main.wav",
+  "bgm_volume_db": -24,
+  "pronunciations": {
+    "一鬨而散": "一哄而散"
+  }
+}

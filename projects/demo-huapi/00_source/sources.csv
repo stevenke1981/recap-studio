@@ -1,0 +1,3 @@
+asset_id,type,source,url_or_ref,license,used_in,notes
+liaozhai-huapi,text,book,https://zh.wikisource.org/wiki/聊齋志異/卷一/畫皮,Public Domain,all,蒲松齡《聊齋志異・畫皮》原文；本片為白話改寫加評論，非逐字朗讀
+main.wav,bgm,original,scripts generated (ffmpeg sine pad),Original,all,示範用合成氛圍音

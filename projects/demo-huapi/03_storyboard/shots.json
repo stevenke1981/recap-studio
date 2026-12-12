@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "project": "demo-huapi",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "開場 一張人皮",
+      "segments": [
+        {
+          "id": "ch01_s001",
+          "text": "深夜，書齋裡只點著一盞燈。一個青面獠牙的東西，把一張人皮鋪在床上，拿起彩筆，一筆一筆，描眉，點唇。",
+          "image": "04_assets/images/ch01_s001.png",
+          "image_prompt": "深夜書齋，燭火搖曳，一張人皮平鋪在書案上，一隻青色鬼手握著彩筆描眉，寫實古裝電影劇照，冷月光從窗紙透入",
+          "motion": "zoom_in",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch01_s002",
+          "text": "畫完了，它把人皮抖一抖，像披衣服一樣披在身上。下一秒，站在燈下的，是一位楚楚可憐的少女。",
+          "image": "04_assets/images/ch01_s001.png",
+          "image_prompt": "",
+          "motion": "zoom_out",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch01_s003",
+          "text": "窗外，有一個人正透過窗縫，看見了這一切。他，就是把這位少女帶回家的人。",
+          "image": "04_assets/images/ch01_s001.png",
+          "image_prompt": "",
+          "motion": "pan_left",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch01_s004",
+          "text": "今天這一集，我們一口氣講完《聊齋志異》裡最有名的鬼故事，《畫皮》。",
+          "image": "04_assets/images/ch01_s001.png",
+          "image_prompt": "",
+          "motion": "pan_right",
+          "source": "ai",
+          "source_ref": ""
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "第一章 路上的少女",
+      "segments": [
+        {
+          "id": "ch02_s001",
+          "text": "故事發生在山西太原。有個讀書人姓王，大家叫他王生。某天清晨他出門，看見路上有個少女，抱著包袱，一個人急急忙忙地走。",
+          "image": "04_assets/images/ch02_s001.png",
+          "image_prompt": "清晨薄霧的郊外小路，明代書生青衫方巾，回頭看著一位素衣少女抱著包袱獨行，寫實電影劇照",
+          "motion": "zoom_in",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch02_s002",
+          "text": "王生追上去搭話。少女說，她被父母賣給有錢人家當妾，正室天天打罵她，她受不了，才逃了出來，可是也不知道該往哪裡去。",
+          "image": "04_assets/images/ch02_s001.png",
+          "image_prompt": "",
+          "motion": "zoom_out",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch02_s003",
+          "text": "王生一聽，說，我家就在附近，不如先到我那裡躲一躲。少女點頭答應。王生把她藏在書齋裡，連妻子都沒有說實話。",
+          "image": "04_assets/images/ch02_s001.png",
+          "image_prompt": "",
+          "motion": "pan_left",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch02_s004",
+          "text": "這裡我想先停一下。一個來歷不明的女子，在荒郊野外獨行，故事說得又那麼可憐，王生有沒有懷疑過？其實有。",
+          "image": "04_assets/images/ch02_s004.png",
+          "image_prompt": "書生在昏暗書齋中與素衣少女對坐，少女低頭，書生眼神熱切，燭光暖色，寫實",
+          "motion": "pan_right",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch02_s005",
+          "text": "但他心裡想要的東西，比他的懷疑更大聲。蒲松齡寫鬼，其實常常是在寫人。",
+          "image": "04_assets/images/ch02_s004.png",
+          "image_prompt": "",
+          "motion": "zoom_in",
+          "source": "ai",
+          "source_ref": ""
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "第二章 道士的警告",
+      "segments": [
+        {
+          "id": "ch03_s001",
+          "text": "過了幾天，王生在市集上遇到一個道士。道士盯著他看了很久，問他，你最近遇到了什麼？王生說，沒有啊。",
+          "image": "04_assets/images/ch03_s001.png",
+          "image_prompt": "熱鬧明代市集，灰袍長鬚道士攔住書生，神情凝重地盯著他的臉，寫實電影劇照",
+          "motion": "zoom_out",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch03_s002",
+          "text": "道士說，你身上邪氣纏繞，怎麼會說沒有？王生還是不承認。道士嘆了口氣，說，糊塗啊，世上竟然有死到臨頭還不醒悟的人。",
+          "image": "04_assets/images/ch03_s001.png",
+          "image_prompt": "",
+          "motion": "pan_left",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch03_s003",
+          "text": "王生心裡起了疑，可是一想到那位少女嬌弱的樣子，又覺得道士多半是在騙錢。很多時候，人不是看不見真相，而是不想看見。",
+          "image": "04_assets/images/ch03_s001.png",
+          "image_prompt": "",
+          "motion": "pan_right",
+          "source": "ai",
+          "source_ref": ""
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "第三章 窗縫裡的真相",
+      "segments": [
+        {
+          "id": "ch04_s001",
+          "text": "那天王生回家，發現書齋的門從裡面閂上了。他繞到窗邊，從窗縫往裡看，看見的，就是我們開頭那一幕。",
+          "image": "04_assets/images/ch04_s001.png",
+          "image_prompt": "書生彎腰從窗紙破洞往內窺看，表情驚恐，月光照在他臉上，寫實電影劇照",
+          "motion": "zoom_in",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch04_s002",
+          "text": "一個猙獰的厲鬼，正在給人皮上色。王生嚇得魂飛魄散，爬著逃了出去，連夜去找那個道士。",
+          "image": "04_assets/images/ch04_s001.png",
+          "image_prompt": "",
+          "motion": "zoom_out",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch04_s003",
+          "text": "道士給了他一柄蠅拂，叫他掛在臥房門口。到了半夜，門外傳來窸窸窣窣的聲音。",
+          "image": "04_assets/images/ch04_s003.png",
+          "image_prompt": "書齋門上懸掛一柄白色蠅拂，門外夜色陰森，寫實",
+          "motion": "pan_left",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch04_s004",
+          "text": "那個女子來了，看見蠅拂，不敢進門，站在外面咬牙切齒，很久才走。",
+          "image": "04_assets/images/ch04_s003.png",
+          "image_prompt": "",
+          "motion": "pan_right",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch04_s005",
+          "text": "可是沒過多久，她又回來了。她罵道，道士嚇唬我，難道吃到嘴邊的東西，還要吐出來不成？",
+          "image": "04_assets/images/ch04_s003.png",
+          "image_prompt": "",
+          "motion": "zoom_in",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch04_s006",
+          "text": "她一把扯碎蠅拂，撞開房門，直接撲上王生的床，撕開他的胸膛，掏出心臟，揚長而去。",
+          "image": "04_assets/images/ch04_s003.png",
+          "image_prompt": "",
+          "motion": "zoom_out",
+          "source": "ai",
+          "source_ref": ""
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "第四章 一顆心的代價",
+      "segments": [
+        {
+          "id": "ch05_s001",
+          "text": "王生的妻子陳氏，哭著去求道士。道士追到城南，一劍斬下，那個鬼化成一縷濃煙，只剩下一張人皮，眉眼手腳，樣樣俱全。",
+          "image": "04_assets/images/ch05_s001.png",
+          "image_prompt": "藍布衣裙的婦人跪在雨中街頭，向灰袍道士哭求，寫實電影劇照",
+          "motion": "pan_left",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch05_s002",
+          "text": "道士把人皮捲起來，像捲畫軸一樣收走了。",
+          "image": "04_assets/images/ch05_s001.png",
+          "image_prompt": "",
+          "motion": "pan_right",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch05_s003",
+          "text": "但王生的心，已經找不回來了。道士說，我救不了他，不過市集上有個瘋乞丐，也許有辦法。",
+          "image": "04_assets/images/ch05_s001.png",
+          "image_prompt": "",
+          "motion": "zoom_in",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch05_s004",
+          "text": "陳氏去求那個乞丐。乞丐當眾羞辱她，用棍子打她，最後還吐了一口痰，叫她吞下去。陳氏紅著臉，忍著噁心，吞了。",
+          "image": "04_assets/images/ch05_s004.png",
+          "image_prompt": "衣衫襤褸的瘋癲乞丐坐在市集泥地上大笑，婦人跪在他面前，圍觀人群指指點點，寫實",
+          "motion": "zoom_out",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch05_s005",
+          "text": "圍觀的人一鬨而散。",
+          "image": "04_assets/images/ch05_s004.png",
+          "image_prompt": "",
+          "motion": "pan_left",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch05_s006",
+          "text": "回家以後，陳氏抱著丈夫的屍體痛哭，突然一陣噁心，吐出一團東西，正好落進王生胸口的傷口裡。那是一顆還在跳動的心。",
+          "image": "04_assets/images/ch05_s004.png",
+          "image_prompt": "",
+          "motion": "pan_right",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch05_s007",
+          "text": "王生，活了過來。",
+          "image": "04_assets/images/ch05_s004.png",
+          "image_prompt": "",
+          "motion": "zoom_in",
+          "source": "ai",
+          "source_ref": ""
+        }
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "結尾 誰才是畫皮",
+      "segments": [
+        {
+          "id": "ch06_s001",
+          "text": "故事講完了。蒲松齡在篇末感嘆，愚蠢的人，明明是妖怪，卻當成美人；明明是忠告，卻當成胡說。",
+          "image": "04_assets/images/ch06_s001.png",
+          "image_prompt": "晨光中的書齋，書案上空無一物，只留下一支彩筆，寫實電影劇照，寧靜",
+          "motion": "zoom_out",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch06_s002",
+          "text": "貪圖別人的美色，最後付出代價的，卻是自己的妻子。",
+          "image": "04_assets/images/ch06_s001.png",
+          "image_prompt": "",
+          "motion": "pan_left",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch06_s003",
+          "text": "所以，回到開頭那張人皮。厲鬼用彩筆畫出了一張美人臉，但真正讓王生看不清的，也許不是那張皮，而是他自己心裡的那支筆。",
+          "image": "04_assets/images/ch06_s001.png",
+          "image_prompt": "",
+          "motion": "pan_right",
+          "source": "ai",
+          "source_ref": ""
+        },
+        {
+          "id": "ch06_s004",
+          "text": "如果是你，在路上遇到那位少女，你會帶她回家嗎？歡迎在留言區告訴我。我們下一集再見。",
+          "image": "04_assets/images/ch06_s001.png",
+          "image_prompt": "",
+          "motion": "zoom_in",
+          "source": "ai",
+          "source_ref": ""
+        }
+      ]
+    }
+  ]
+}
